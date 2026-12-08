@@ -4,7 +4,7 @@ Raubot LM 使用的推論引擎（Windows x64、Linux x64）。一個引擎包�
 
 | 系統與顯示卡 | 要下載的檔案 |
 |---|---|
-| Windows，NVIDIA | `raubot.cpp-cuda-hybrid-…-win-x64.zip` 和 `vendor-cuda-…-win-x64.zip` |
+| Windows，NVIDIA | `raubot.cpp-cuda-hybrid-…-win-x64.zip` 和 `vendor-cuda-…-win-x64.zip`（已檢查啟動與相依函式庫） |
 | Windows，AMD Radeon RX 6800／6900、7000、9000 系列 | `raubot.cpp-hip-hybrid-…-win-x64.zip` 和 `vendor-hip-…-win-x64.zip` |
 | Linux，NVIDIA | `raubot.cpp-cuda-hybrid-…-linux-x64.zip` 和 `vendor-cuda-…-linux-x64.zip` |
 | Linux，AMD | `raubot.cpp-hip-hybrid-…-linux-x64.zip` 和 `vendor-hip-…-linux-x64.zip`（不支援 WSL） |
@@ -38,7 +38,7 @@ Inference engines used by Raubot LM (Windows x64 and Linux x64). One engine pack
 
 | System and GPU | Files to download |
 |---|---|
-| Windows, NVIDIA | `raubot.cpp-cuda-hybrid-…-win-x64.zip` and `vendor-cuda-…-win-x64.zip` |
+| Windows, NVIDIA | `raubot.cpp-cuda-hybrid-…-win-x64.zip` and `vendor-cuda-…-win-x64.zip` (startup and dependency libraries checked) |
 | Windows, AMD Radeon RX 6800/6900, 7000 and 9000 series | `raubot.cpp-hip-hybrid-…-win-x64.zip` and `vendor-hip-…-win-x64.zip` |
 | Linux, NVIDIA | `raubot.cpp-cuda-hybrid-…-linux-x64.zip` and `vendor-cuda-…-linux-x64.zip` |
 | Linux, AMD | `raubot.cpp-hip-hybrid-…-linux-x64.zip` and `vendor-hip-…-linux-x64.zip` (WSL is not supported) |
